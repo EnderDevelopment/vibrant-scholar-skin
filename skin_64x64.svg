@@ -1,0 +1,168 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64' shape-rendering='crispEdges'>
+  <!-- 64x64 Minecraft skin, classic layout, base layer.
+       Palette: skin #F5D3B3, skinShade #E3B98F, hair #8A7668, hairDark #6E5D50, hairLight #9E8B7C,
+       gFrame #7B3FA0, gFrameDk #5C2C7A, lens #101010, blazer #6A3AA0, blazerDk #542C82,
+       blazerLt #7E4CB4, shirt #F2F2F2, shirtSh #D8D8D8, tie #4B2478, wSleeve #E8E8E8, wShade #D2D2D2 -->
+
+  <!-- ================= HEAD ================= -->
+  <!-- top (8,0) -->
+  <rect x='8' y='0' width='8' height='8' fill='#8A7668'/>
+  <rect x='9' y='0' width='1' height='2' fill='#9E8B7C'/>
+  <rect x='12' y='1' width='2' height='1' fill='#6E5D50'/>
+  <rect x='10' y='3' width='1' height='1' fill='#9E8B7C'/>
+  <rect x='14' y='4' width='1' height='2' fill='#6E5D50'/>
+  <rect x='11' y='6' width='2' height='1' fill='#6E5D50'/>
+  <rect x='13' y='7' width='1' height='1' fill='#9E8B7C'/>
+  <rect x='15' y='0' width='1' height='1' fill='#6E5D50'/>
+  <!-- bottom (16,0) : skin -->
+  <rect x='16' y='0' width='8' height='8' fill='#F5D3B3'/>
+  <rect x='18' y='6' width='4' height='2' fill='#E3B98F'/>
+  <!-- right (0,8) -->
+  <rect x='0' y='8' width='8' height='8' fill='#F5D3B3'/>
+  <rect x='0' y='8' width='8' height='4' fill='#8A7668'/>
+  <rect x='0' y='12' width='2' height='2' fill='#8A7668'/>
+  <rect x='5' y='9' width='1' height='1' fill='#6E5D50'/>
+  <rect x='2' y='14' width='4' height='2' fill='#E3B98F'/>
+  <!-- left (16,8) -->
+  <rect x='16' y='8' width='8' height='8' fill='#F5D3B3'/>
+  <rect x='16' y='8' width='8' height='4' fill='#8A7668'/>
+  <rect x='22' y='12' width='2' height='2' fill='#8A7668'/>
+  <rect x='18' y='9' width='1' height='1' fill='#9E8B7C'/>
+  <rect x='20' y='14' width='4' height='2' fill='#E3B98F'/>
+  <!-- front (8,8) : face -->
+  <rect x='8' y='8' width='8' height='8' fill='#F5D3B3'/>
+  <!-- messy fringe -->
+  <rect x='8' y='8' width='8' height='2' fill='#8A7668'/>
+  <rect x='8' y='10' width='2' height='1' fill='#8A7668'/>
+  <rect x='11' y='10' width='1' height='1' fill='#8A7668'/>
+  <rect x='14' y='10' width='2' height='1' fill='#8A7668'/>
+  <rect x='9' y='8' width='1' height='1' fill='#9E8B7C'/>
+  <rect x='13' y='9' width='1' height='1' fill='#6E5D50'/>
+  <rect x='15' y='10' width='1' height='1' fill='#6E5D50'/>
+  <!-- glasses (large, purple frames, black lenses): row y=11-12, bridge, temples -->
+  <rect x='8' y='11' width='3' height='2' fill='#101010'/>
+  <rect x='13' y='11' width='3' height='2' fill='#101010'/>
+  <rect x='8' y='10' width='3' height='1' fill='#7B3FA0'/>
+  <rect x='13' y='10' width='3' height='1' fill='#7B3FA0'/>
+  <rect x='8' y='13' width='3' height='1' fill='#7B3FA0'/>
+  <rect x='13' y='13' width='3' height='1' fill='#7B3FA0'/>
+  <rect x='8' y='11' width='1' height='2' fill='#7B3FA0'/>
+  <rect x='15' y='11' width='1' height='2' fill='#7B3FA0'/>
+  <rect x='11' y='11' width='2' height='1' fill='#7B3FA0'/>
+  <!-- temples on side faces -->
+  <rect x='0' y='11' width='2' height='1' fill='#7B3FA0'/>
+  <rect x='22' y='11' width='2' height='1' fill='#7B3FA0'/>
+  <!-- wide smiling teeth -->
+  <rect x='9' y='15' width='6' height='1' fill='#FFFFFF'/>
+  <rect x='10' y='15' width='1' height='1' fill='#D8D8D8'/>
+  <rect x='12' y='15' width='1' height='1' fill='#D8D8D8'/>
+  <rect x='8' y='14' width='1' height='1' fill='#E3B98F'/>
+  <rect x='15' y='14' width='1' height='1' fill='#E3B98F'/>
+  <!-- back (24,8) : hair -->
+  <rect x='24' y='8' width='8' height='8' fill='#8A7668'/>
+  <rect x='24' y='14' width='8' height='2' fill='#F5D3B3'/>
+  <rect x='25' y='10' width='1' height='2' fill='#9E8B7C'/>
+  <rect x='28' y='9' width='2' height='1' fill='#6E5D50'/>
+  <rect x='30' y='12' width='1' height='1' fill='#6E5D50'/>
+  <rect x='26' y='13' width='1' height='1' fill='#9E8B7C'/>
+
+  <!-- ================= BODY ================= -->
+  <!-- top (20,16) : blazer shoulders -->
+  <rect x='20' y='16' width='8' height='4' fill='#6A3AA0'/>
+  <rect x='23' y='17' width='2' height='2' fill='#4B2478'/>
+  <!-- bottom (28,16) -->
+  <rect x='28' y='16' width='8' height='4' fill='#6A3AA0'/>
+  <!-- right (16,20) : left side of body = white shirt panel -->
+  <rect x='16' y='20' width='4' height='12' fill='#F2F2F2'/>
+  <rect x='16' y='20' width='1' height='12' fill='#D8D8D8'/>
+  <!-- left (28,20) : purple blazer -->
+  <rect x='28' y='20' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='28' y='20' width='1' height='12' fill='#542C82'/>
+  <!-- front (20,20) : asymmetric blazer over shirt + tie -->
+  <rect x='20' y='20' width='8' height='12' fill='#6A3AA0'/>
+  <!-- white shirt showing on left chest (wearer's left = image right of center) -->
+  <rect x='23' y='20' width='3' height='10' fill='#F2F2F2'/>
+  <rect x='23' y='20' width='3' height='1' fill='#D8D8D8'/>
+  <!-- purple tie down the shirt -->
+  <rect x='24' y='21' width='1' height='8' fill='#4B2478'/>
+  <rect x='24' y='20' width='1' height='1' fill='#5E3194'/>
+  <!-- blazer lapel lines -->
+  <rect x='22' y='20' width='1' height='10' fill='#542C82'/>
+  <rect x='26' y='20' width='1' height='12' fill='#542C82'/>
+  <!-- back (32,20) : purple blazer -->
+  <rect x='32' y='20' width='8' height='12' fill='#6A3AA0'/>
+  <rect x='32' y='20' width='1' height='12' fill='#542C82'/>
+  <rect x='36' y='24' width='2' height='3' fill='#7E4CB4'/>
+
+  <!-- ================= RIGHT ARM (image left columns 40-56) : WHITE sleeve -->
+  <!-- top (44,16) -->
+  <rect x='44' y='16' width='4' height='4' fill='#E8E8E8'/>
+  <!-- bottom (48,16) : skin hand -->
+  <rect x='48' y='16' width='4' height='4' fill='#F5D3B3'/>
+  <!-- right (40,20) -->
+  <rect x='40' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <rect x='40' y='20' width='1' height='12' fill='#D2D2D2'/>
+  <!-- front (44,20) -->
+  <rect x='44' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <rect x='44' y='28' width='4' height='1' fill='#D2D2D2'/>
+  <rect x='45' y='22' width='1' height='2' fill='#F8F8F8'/>
+  <!-- left (48,20) -->
+  <rect x='48' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <!-- back (52,20) -->
+  <rect x='52' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <rect x='53' y='23' width='1' height='2' fill='#D2D2D2'/>
+
+  <!-- ================= LEFT ARM (columns 32-48, row 36-52) : PURPLE sleeve -->
+  <!-- top (36,48) -->
+  <rect x='36' y='48' width='4' height='4' fill='#6A3AA0'/>
+  <!-- bottom (40,48) : skin hand -->
+  <rect x='40' y='48' width='4' height='4' fill='#F5D3B3'/>
+  <!-- right (32,52) -->
+  <rect x='32' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='32' y='52' width='1' height='12' fill='#542C82'/>
+  <!-- front (36,52) -->
+  <rect x='36' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='37' y='55' width='1' height='2' fill='#7E4CB4'/>
+  <rect x='36' y='61' width='4' height='1' fill='#542C82'/>
+  <!-- left (40,52) -->
+  <rect x='40' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <!-- back (44,52) -->
+  <rect x='44' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='45' y='56' width='1' height='2' fill='#542C82'/>
+
+  <!-- ================= RIGHT LEG (columns 0-16, rows 16-32) : WHITE pant -->
+  <!-- top (4,16) -->
+  <rect x='4' y='16' width='4' height='4' fill='#E8E8E8'/>
+  <!-- bottom (8,16) : shoe dark -->
+  <rect x='8' y='16' width='4' height='4' fill='#B8B8B8'/>
+  <!-- right (0,20) -->
+  <rect x='0' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <rect x='0' y='20' width='1' height='12' fill='#D2D2D2'/>
+  <!-- front (4,20) -->
+  <rect x='4' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <rect x='4' y='28' width='4' height='2' fill='#D2D2D2'/>
+  <rect x='6' y='22' width='1' height='2' fill='#F8F8F8'/>
+  <!-- left (8,20) -->
+  <rect x='8' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <!-- back (12,20) -->
+  <rect x='12' y='20' width='4' height='12' fill='#E8E8E8'/>
+  <rect x='13' y='23' width='1' height='2' fill='#D2D2D2'/>
+
+  <!-- ================= LEFT LEG (columns 16-32, rows 48-64) : PURPLE pant -->
+  <!-- top (20,48) -->
+  <rect x='20' y='48' width='4' height='4' fill='#6A3AA0'/>
+  <!-- bottom (24,48) : shoe -->
+  <rect x='24' y='48' width='4' height='4' fill='#3A2060'/>
+  <!-- right (16,52) -->
+  <rect x='16' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='16' y='52' width='1' height='12' fill='#542C82'/>
+  <!-- front (20,52) -->
+  <rect x='20' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='21' y='55' width='1' height='2' fill='#7E4CB4'/>
+  <rect x='20' y='61' width='4' height='2' fill='#542C82'/>
+  <!-- left (24,52) -->
+  <rect x='24' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <!-- back (28,52) -->
+  <rect x='28' y='52' width='4' height='12' fill='#6A3AA0'/>
+  <rect x='29' y='56' width='1' height='2' fill='#542C82'/>
+</svg>
